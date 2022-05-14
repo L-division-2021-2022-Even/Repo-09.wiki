@@ -1,0 +1,9 @@
+# Gathering Pertinent Information
+### Team 9
+### Name: Ainapure Darshan
+### Roll no: 1221
+| SI.NO | Components or Parts used<br/> [Electronics and Mechanical] | Mechanism/Working<br/>principle Identified | Links |
+|-------|------------------------------------------------------------|--------------------------------------------|-------|
+|1.|Master and Slave Remote Control:<br/>![](https://4.bp.blogspot.com/-Dnj9dXw1CKk/VJP-Y1FCVCI/AAAAAAAAAWg/-j45unF-sKI/s1600/Capture3.JPG)<br/> Electronics: <br/>Arduino uno, Bluetooth Module,Chassis, Breadboard,<br/> RF Transmitter Module, RF Receiver Module, 9V Battery,<br/> Motors and L293D Motor.<br/> Mechanical:<br/> Wheels.| The Master Robot is going to<br/> control from a Android device<br/> and an app to control our<br/> master robot, we can make<br/> android app from MIT app<br/> inventer.| https://learnhowtomakerobot.blogspot.com/2014/12/how-to-make-master-and-slave-robot.html |
+|2.| Master Slave Gesture Control robot:<br/>![](https://hackster.imgix.net/uploads/attachments/999537/snapshot295_LK0NbN5E5S.png?auto=compress%2Cformat&w=680&h=510&fit=max) <br/> Electronics:<br/> Arduino UNO, Arduino Nano R3, HC-05 Bluetooth Module, Sparkfun Triple axis accelerometer and gyro Breakout-MPU-6050, DC Motor, Texas Instruments Dual H-Bridge motor drivers L293D, 9V battery.<br/>Mechanical: <br/> Soldeering iron, solder wire ,Tape, foam, Multitool, Screwdriver.| This robot is radio operated <br/>which is, self powered, and<br/> master controller, decodes <br/>all the commands recieved<br/> from the transmittor and<br/> gives commands to slave<br/> micro controller. Slave<br/> microcontroller is responsible<br/> for executing all the <br/>commands recieved from the master.The robot moves in forward, reverse, left and right directions.| https://create.arduino.cc/projecthub/shubhamsuresh/how-to-make-a-gesture-control-robot-at-home-a3f4a4 |
+| 3. |
