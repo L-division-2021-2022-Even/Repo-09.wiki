@@ -1,6 +1,3 @@
-# Name:Yeshna Irkal
-## Roll no:1239
-### Team 09
 
  | SI NO | COMPONENTS | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
  |-------|------------|----------------------------------------|-------|
